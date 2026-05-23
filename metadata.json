@@ -1,0 +1,6 @@
+{
+  "name": "PrepAI",
+  "description": "An expert analysis system for coaching centers to extract structured data and insights from CBSE Class 10/12 question papers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
