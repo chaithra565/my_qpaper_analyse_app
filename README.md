@@ -1,20 +1,25 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+<img width="1232" height="592" alt="WhatsApp Image 2026-06-15 at 6 23 13 PM" src="https://github.com/user-attachments/assets/41eb85c9-de03-4f35-88c5-25200787e723" />
+
 </div>
 
-# Run and deploy your AI Studio app
+# 📚 AI-Powered Question Paper Analyser
 
-This contains everything you need to run your app locally.
+An intelligent web application that simplifies academic preparation by analyzing one or multiple question papers to provide deep, actionable insights instantly. Generated with the power of Google AI Studio. 🚀✨
 
-View your app in AI Studio: https://ai.studio/apps/ee52eb54-0c4b-45b7-b9a8-b63fbabb0e1e
+---
 
-## Run Locally
+## 🚀 Features
+* 🔍 **Multi-Paper Analysis:** Upload and analyze multiple question papers simultaneously.
+* 📊 **Smart Insights:** Extracts key topics, recurring questions, and weightage distribution.
+* ⚡ **Instant Summary:** Generates structured overviews to help students and educators focus on what matters most.
 
-**Prerequisites:**  Node.js
+---
 
+## 🛠️ Tech Stack
+* 🔷 **Language:** TypeScript – For clean, structured, and reliable code logic.
+* 🎨 **Styling & Structure:** HTML5 & CSS3 for a clean and modern dashboard.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+Made with 💻 and ❤️ by Chaithra R
